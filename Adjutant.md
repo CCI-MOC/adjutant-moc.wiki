@@ -15,3 +15,6 @@ After being approved, a task may require an additional step of user input. This 
 
 ## Delegate APIs
 These are action-less tasks that query and return the state of the system but do not perform any modifications on it. For example, querying the access list of a project or requesting billing information.
+
+## Feature Sets
+These are collection of actions, tasks, and delegate APIs that can extend the already present functionality in adjutant, replacing its plugin mechanism.
