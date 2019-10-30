@@ -1,1 +1,1 @@
-Welcome to the adjutant-moc wiki!
+Adjutant-MOC is built as a [feature set](Adjutant#Feature Sets) on top of [adjutant](Adjutant). This allows it to build upon the foundational concepts and functionality of adjutant, while including its own set of functionality.
