@@ -7,6 +7,4 @@ Both [OpenStack](https://docs.openstack.org/keystone/latest/admin/identity-conce
 
 OpenStack limits project names to a maximum of [64 characters](https://opendev.org/openstack/keystone/src/commit/20344d952a516c711ebf426cd8120e68e99a25eb/keystone/resource/schema.py#L17-L22).
 
-OpenShift limits project names to a maximum of 63 characters.
-
-Least common denominator is 63 characters. 
+OpenShift [limits](https://cookbook.openshift.org/projects-and-user-collaboration/why-when-i-try-to-create-a-new-project-does-it-keep-failing.html) project names to a maximum of 63 characters, with only lowercase, numbers and dashes allowed.
